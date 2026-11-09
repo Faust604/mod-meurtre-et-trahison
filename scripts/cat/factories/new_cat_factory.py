@@ -301,7 +301,7 @@ class NewCatFactory(BaseCatFactory, ABC):
     @classmethod
     @abstractmethod
     def _get_random_alignement(cls):
-        if 
+        if cat.Alignement=null:
         return Alignement()
 
     @classmethod
