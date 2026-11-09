@@ -318,6 +318,4 @@ class Alignement:
             else:
                 self[opinion_affected] -= amount_affected
                 return opinion_affected, amount_affected
-            else:
-                return None
 
