@@ -319,3 +319,7 @@ class Alignement:
                 self[opinion_affected] -= amount_affected
                 return opinion_affected, amount_affected
 
+        def event_influence(self, opinion_affected, force):
+            amount_affected=round(randint(1,2)*(self.malleabillity*force)/250, 0)
+            self[opinion_affected] += amount_affected
+            return opinion_affected
